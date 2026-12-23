@@ -1,3 +1,60 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
 body {
   margin: 0;
+  background: #f5f6f8;
+  color: #141821;
+  font-family: Geist, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
 }
+
+button,
+input {
+  font-family: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: oklch(0.5 0.15 262);
+  text-decoration: none;
+}
+
+a:hover {
+  color: oklch(0.42 0.15 262);
+}
+
+input::placeholder {
+  color: #8a909c;
+}
+
+button:focus-visible,
+input:focus-visible {
+  outline: 2px solid oklch(0.5 0.15 262);
+  outline-offset: 2px;
+}
+
+@keyframes sheetup {
+  from { opacity: 0; transform: translate(-50%, 16px); }
+  to { opacity: 1; transform: translate(-50%, 0); }
+}
+
+@keyframes fadein {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: none; }
+}
+
+.hover-soft:hover { background: #f5f6f8; }
+.hover-ink:hover { color: #141821; }
+.hover-outline:hover { border-color: #141821; }
+.hover-lift:hover { border-color: #c9ced6; box-shadow: 0 6px 18px rgba(20, 24, 33, 0.07); }
+.hover-icon:hover { background: #f0f2f5; color: #141821; }
+.hover-row:hover { background: #f9fafb; }
+.hover-accent:hover { background: oklch(0.44 0.15 262); }
+.hover-soft-ink:hover { background: #f5f6f8; color: #141821; }
